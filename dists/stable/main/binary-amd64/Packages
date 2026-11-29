@@ -629,16 +629,16 @@ Description: Soplos Plymouth theme.
  Build date: 2025-12-20
 
 Package: soplos-release
-Version: 1.0.1-1
+Version: 1.0.1-2
 Architecture: all
 Maintainer: Sergi Perich
 Priority: required
 Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-1_all.deb
-Size: 2418496
-SHA256: 7899903e534e881befcf3bfd4ec8e2bbfea25888250e152f18b94a484c5b0e36
-SHA1: 8df5f1e5d69e97b6ca385dc0ae751a2d84ef7780
-MD5sum: d9e2cb57e85348fc194a5cd87e36810b
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-2_all.deb
+Size: 2418544
+SHA256: 1b255d8411a64eb0719ffdde0acc3b0c5ad0c1a10f2629db024de2cf85faa84a
+SHA1: 9b7e717c04d829c25e176ecbf05ce4d106610c0c
+MD5sum: a52da4be9ea14f1e2840a6b8f422f2bb
 Description: Soplos Linux release information (internal system package)
  This package contains release information and version files for Soplos Linux.
  It is essential for operating system identification.
