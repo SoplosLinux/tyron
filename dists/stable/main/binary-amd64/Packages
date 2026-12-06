@@ -185,6 +185,21 @@ Description: Include btrfs snapshots in GRUB menu
  This package includes the grub-btrfsd daemon which automatically updates the
  grub menu when snapshots are created or deleted.
 
+Package: grub-theme-soplos-v2
+Version: 1.0
+Architecture: all
+Depends: grub2-common | grub-common
+Maintainer: Sergi Perich
+Priority: optional
+Section: misc
+Filename: pool/main/g/grub-theme-soplos-v2/grub-theme-soplos-v2_1.0_all.deb
+Size: 293804
+SHA256: d186d322607a5d01e0ed18f6b1ed999296029525766fb0896ac5583c2128a5a1
+SHA1: 6cf740e0848961189742596c1ea1bb57d7ee0d14
+MD5sum: e7fe1deb32d17ac743d1f2628588a14b
+Description: Tema GRUB2 v2 para Soplos Linux
+ Tema moderno para GRUB2 basado en el estilo de GoldenDog Linux adaptado a Soplos Linux.
+
 Package: kitty-soplos
 Version: 0.0.5-1
 Architecture: all
@@ -315,6 +330,21 @@ SHA256: b2479fdd8391cc6fc8671264b0dd1b7b80352d905224de754c0dad254ad4631f
 SHA1: 745f03a6fab520d42771784b81b60603524f0285
 MD5sum: 86f457b421b2b575b7a45e047d1ff96c
 Description: Configure MSI keyboard RGB lighting
+
+Package: plymouth-theme-soplos-v2
+Version: 1.0
+Architecture: all
+Depends: plymouth, plymouth-themes
+Maintainer: Sergi Perich
+Priority: optional
+Section: themes
+Filename: pool/main/p/plymouth-theme-soplos-v2/plymouth-theme-soplos-v2_1.0_all.deb
+Size: 269852
+SHA256: 9d4cef1907c8a7861c487ef7f4bec29a824eb7d978b88f1839f910850f19bdb9
+SHA1: a3201187c90175e7d693aacbdb280814f9f9f2aa
+MD5sum: 45858a31cfffcf825c37b42f6edb5434
+Description: Tema Plymouth v2 para Soplos Linux
+ Tema animado con cuadrícula radial, halo cálido y aros orbitales inspirado en la presentación de Soplos Linux.
 
 Package: scx-loader
 Version: 1.2.0-1
