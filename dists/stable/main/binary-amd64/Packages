@@ -824,18 +824,18 @@ Description: Fondos de pantalla para SopLOS
  para el sistema operativo Soplos Linux Tyron.
 
 Package: soplos-wallpapers2027
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.0_all.deb
-Size: 24704348
-SHA256: 569d88b9fa9e602d5049a8f84094f89d9ccfeaf5855c8a5f93b94df82dc13ad9
-SHA1: 5df0e8ade89e47fe7eed3523b82a4841f3e75931
-MD5sum: bb07c049bbcaf93cceda4e4f64b9891f
+Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.1_all.deb
+Size: 26081920
+SHA256: 5f9242e7916d344af2b2a540f3b159501002e0eaa533b954c8ab8582a033eeb7
+SHA1: cb7aa3dd83d4253fb3488950be4cf41f41ec025e
+MD5sum: c693291108c07cf9451ce6664b13c021
 Description: Soplos Linux 2027 wallpapers
- Extra pack of ten wallpapers in 3840x2160 for Soplos Linux Tyron.
+ Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Tyron.
 
 Package: soplos-webapp-manager
 Version: 3.0.0
