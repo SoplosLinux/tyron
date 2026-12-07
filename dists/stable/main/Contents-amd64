@@ -384,6 +384,7 @@ usr/share/doc/soplos-theme-manager/screenshots/screenshot05.png	    x11/soplos-t
 usr/share/doc/soplos-theme-manager/screenshots/screenshot06.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-theme-manager/screenshots/screenshot07.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-theme-manager/screenshots/screenshot08.png	    x11/soplos-theme-manager
+usr/share/doc/soplos-theme-manager/screenshots/screenshot09.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-vmware-modules/changelog.gz	    misc/soplos-vmware-modules
 usr/share/doc/soplos-webapp-manager/changelog.gz	    utils/soplos-webapp-manager
 usr/share/doc/soplos-webapp-manager/copyright	    utils/soplos-webapp-manager
@@ -95869,12 +95870,11 @@ usr/share/soplos-limine-theme/background.png	    admin/soplos-limine-theme
 usr/share/soplos-linux-installer/editions/boro.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyron.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyson.json	    admin/soplos-linux-installer
-usr/share/soplos-theme-manager/base-themes/soplos-2.0.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/soplos-classic-black.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/soplos-classic-white.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/soplos-modern-black.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/soplos-modern-white.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/soplos-unity.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-classic-black.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-classic-white.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-modern-black.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-modern-white.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-unity.sth	    x11/soplos-theme-manager
 usr/share/soplos-welcome-live/installer.json	    utils/soplos-welcome-live
 usr/share/terminfo/x/xterm-ghostty	    utils/ghostty,utils/ghostty-tip
 usr/share/vim/vimfiles/compiler/ghostty.vim	    utils/ghostty,utils/ghostty-tip
