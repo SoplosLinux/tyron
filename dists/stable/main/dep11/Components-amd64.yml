@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyron/main/media"
-Time: 20261207T113503
+Time: 20261207T164052
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
