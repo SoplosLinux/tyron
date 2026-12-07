@@ -750,24 +750,6 @@ MD5sum: bee2d6576e341019cf3836d7a746f92d
 Description: Systemd service manager for Soplos Linux
  Control, enable and inspect the systemd services and timers of the computer, read the system and per-service logs, see what slows the boot down, and diagnose and repair what is broken, with a history of every change that can be undone.
 
-Package: soplos-theme-manager
-Version: 3.0.0-1
-Architecture: amd64
-Installed-Size: 57673
-Maintainer: Sergi Perich <info@soploslinux.com>
-Homepage: https://soplos.org
-Depends: xfconf, pkexec, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: scrot, imagemagick, wmctrl, libnotify-bin
-Priority: optional
-Section: x11
-Filename: pool/main/s/soplos-theme-manager/soplos-theme-manager_3.0.0-1_amd64.deb
-Size: 54439082
-SHA256: 2c98bfd52dd0d0f107450ddfff91cd9e4263d8b444daa16a93b4f60c119f6d92
-SHA1: 8a515ac2c47711cd5b57a942e7655c31c200e8d4
-MD5sum: 754dd61579c70034aea673c76dcd55e5
-Description: Theme manager for Soplos Linux Tyron
- Manage the themes, wallpapers, GTK themes, icons and cursors, panel, dock and login screen of Soplos Linux Tyron (Xfce).
-
 Package: soplos-vmware-modules
 Version: 1.0.0
 Architecture: amd64
