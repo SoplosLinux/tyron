@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyron/main/media"
-Time: 20261209T091139
+Time: 20261209T092051
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3376,9 +3376,9 @@ Screenshots:
       width: 1000
       height: 700
 Releases:
-  - version: "3.0.0-1"
+  - version: "3.0.0-2"
     type: stable
-    unix-timestamp: 1796601600
+    unix-timestamp: 1796774400
     description:
       C: "<p>Updated the base desktop themes to the 2027 collection and refreshed the application screenshots.</p><ul><li>Base themes: replaced the six previous themes with the five 2027 themes (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white and 2027-unity).</li><li>Screenshots: updated to nine screenshots covering Themes, Wallpapers, GTK Themes, Icons, Cursors, Panel, Panel Plugins, Dock and Login Screen.</li><li>Footer version: stripped the trailing Debian revision so 3.0.0-1 continues to display as 3.0.0.</li></ul>"
       de: "<p>Die Basis-Desktop-Themes wurden auf die 2027-Kollektion aktualisiert und die Screenshots der Anwendung erneuert.</p><ul><li>Basis-Themes: die sechs bisherigen Themes durch die fünf 2027-Themes ersetzt (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white und 2027-unity).</li><li>Screenshots: auf neun Screenshots aktualisiert, die Themes, Hintergrundbilder, GTK-Themes, Symbole, Cursor, Panel, Panel-Plugins, Dock und Anmeldebildschirm zeigen.</li><li>Version in der Fußzeile: die abschließende Debian-Revision wird entfernt, sodass 3.0.0-1 weiterhin als 3.0.0 angezeigt wird.</li></ul>"
