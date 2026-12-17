@@ -98545,6 +98545,7 @@ usr/share/soplos-docklike/utils/__init__.py	    utils/soplos-docklike
 usr/share/soplos-docklike/utils/icon_utils.py	    utils/soplos-docklike
 usr/share/soplos-limine-theme/background.png	    admin/soplos-limine-theme
 usr/share/soplos-linux-installer/editions/boro.json	    admin/soplos-linux-installer
+usr/share/soplos-linux-installer/editions/sway.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyron.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyson.json	    admin/soplos-linux-installer
 usr/share/soplos-theme-manager/base-themes/2027-classic-black.sth	    x11/soplos-theme-manager
