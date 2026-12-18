@@ -1018,17 +1018,17 @@ Description: Tablet and hybrid device support for Soplos Linux Tyron
  on-screen keyboard to start automatically with XFCE.
 
 Package: tela-soplos-icons
-Version: 1.0.0-6
+Version: 1.0.0-7
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://github.com/SoplosLinux/tela-soplos-icons
 Priority: optional
 Section: x11
-Filename: pool/main/t/tela-soplos-icons/tela-soplos-icons_1.0.0-6_all.deb
-Size: 2765848
-SHA256: 4731e8b5fc04751e3dad0e5086f1eb1a8a1b8f2311655746f7d74a7de8ce9687
-SHA1: adba01fb83e005d4a2261c0fa380cded4d371c3b
-MD5sum: b56f4e6e8103c246e2b501a1e3843f18
+Filename: pool/main/t/tela-soplos-icons/tela-soplos-icons_1.0.0-7_all.deb
+Size: 2765868
+SHA256: d2ded9cd2218a75aa8a433d6260b68a431e84c364f9aa5ffabd689885da99407
+SHA1: 1945d9af2fefa966ef094ccd64cab5d5dab0cce0
+MD5sum: 25a0a295ae45c3f0e23ffcfcc6851ca9
 Description: Tela Soplos icon themes (default, dark and light) for Soplos Linux.
  Icon themes for Soplos Linux based on the Tela ubuntu icon theme and
  recolored with the official Soplos palette. Three variants are installed in
@@ -1036,7 +1036,7 @@ Description: Tela Soplos icon themes (default, dark and light) for Soplos Linux.
  .
  Based on Tela (https://github.com/vinceliuice/Tela-icon-theme). Soplos
  modifications by Sergi Perich and Simnandez.
- Build date: 2026-11-16
+ Build date: 2026-12-18
 
 Package: telegram-desktop
 Version: 7.4.7-1
