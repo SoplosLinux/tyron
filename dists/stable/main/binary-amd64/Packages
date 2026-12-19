@@ -484,20 +484,6 @@ Description: Informe de diagnóstico del sistema para Soplos Linux
  porque estos informes acaban compartiéndose en canales públicos. No se envía
  nada a ningún sitio.
 
-Package: soplos-docklike
-Version: 1.0.4
-Architecture: all
-Depends: python3 (>= 3.8), python3-gi, dbus-x11, debhelper-compat, dh-python, gettext, gir1.2-gtk-3.0, python3-all, python3-cairo, python3-dbus, python3-gi, python3-setuptools, xfce4-docklike-plugin, xfce4-panel (>= 4.14) | xfce4-panel (<< 4.21), xfconf
-Maintainer: Sergi Perich <info@sergiperich.es>
-Priority: optional
-Section: utils
-Filename: pool/main/s/soplos-docklike/soplos-docklike_1.0.4_all.deb
-Size: 985748
-SHA256: dcfd759b3c5d3a0a90d5702588df83d5e505426bcd7582b6d60bc5234b49457e
-SHA1: e816f248e4d59c70fc6b9459ddf5325cfe9dc372
-MD5sum: 358e5470dbdfe18d0e02c527d0944e91
-Description: XFCE Dock icon manager
-
 Package: soplos-fontconfig-woff-fix
 Version: 1.0.0-2
 Architecture: all
