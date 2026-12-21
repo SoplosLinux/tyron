@@ -267,6 +267,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-4" date="2026-12-21">
+      <description>
+        <p>The base themes are renewed with the new icons and Soplos Terminal, and a sixth one is added: 2027-neo.</p>
+        <p xml:lang="es">Los temas base se renuevan con los nuevos iconos y Soplos Terminal, y se añade un sexto: 2027-neo.</p>
+        <p xml:lang="fr">Les thèmes de base sont renouvelés avec les nouvelles icônes et Soplos Terminal, et un sixième est ajouté : 2027-neo.</p>
+        <p xml:lang="pt">Os temas base foram renovados com os novos ícones e o Soplos Terminal, e foi adicionado um sexto: 2027-neo.</p>
+        <p xml:lang="de">Die Basis-Themes wurden mit den neuen Symbolen und Soplos Terminal erneuert, und ein sechstes kommt hinzu: 2027-neo.</p>
+        <p xml:lang="it">I temi di base sono rinnovati con le nuove icone e Soplos Terminal, ed è stato aggiunto un sesto: 2027-neo.</p>
+        <p xml:lang="ru">Базовые темы обновлены: новые значки и Soplos Terminal, добавлена шестая тема — 2027-neo.</p>
+        <p xml:lang="ro">Temele de bază sunt reînnoite cu pictogramele noi și Soplos Terminal, și s-a adăugat a șasea: 2027-neo.</p>
+        <ul>
+          <li>Added: a sixth base theme, 2027-neo. The program now comes with six themes: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo and 2027-unity.</li>
+          <li xml:lang="es">Añadido: un sexto tema base, 2027-neo. El programa trae ahora seis temas: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo y 2027-unity.</li>
+          <li xml:lang="fr">Ajouté : un sixième thème de base, 2027-neo. Le programme est désormais fourni avec six thèmes : 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo et 2027-unity.</li>
+          <li xml:lang="pt">Adicionado: um sexto tema base, 2027-neo. O programa traz agora seis temas: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo e 2027-unity.</li>
+          <li xml:lang="de">Neu: ein sechstes Basis-Theme, 2027-neo. Das Programm enthält jetzt sechs Themes: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo und 2027-unity.</li>
+          <li xml:lang="it">Aggiunto: un sesto tema di base, 2027-neo. Il programma include ora sei temi: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo e 2027-unity.</li>
+          <li xml:lang="ru">Добавлено: шестая базовая тема — 2027-neo. Теперь в программе шесть тем: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo и 2027-unity.</li>
+          <li xml:lang="ro">Adăugat: a șasea temă de bază, 2027-neo. Programul vine acum cu șase teme: 2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white, 2027-neo și 2027-unity.</li>
+          <li>Changed: the five base themes that were already there are new versions. They carry the new Soplos icons, and the dock of the Xfce panel in each one has Soplos Terminal pinned.</li>
+          <li xml:lang="es">Cambiado: los cinco temas base que ya estaban son versiones nuevas. Llevan los nuevos iconos de Soplos, y el dock del panel de Xfce de cada uno tiene Soplos Terminal anclado.</li>
+          <li xml:lang="fr">Modifié : les cinq thèmes de base déjà présents sont de nouvelles versions. Ils portent les nouvelles icônes de Soplos, et le dock du panneau Xfce de chacun a Soplos Terminal épinglé.</li>
+          <li xml:lang="pt">Alterado: os cinco temas base que já existiam são versões novas. Trazem os novos ícones do Soplos, e o dock do painel do Xfce de cada um tem o Soplos Terminal afixado.</li>
+          <li xml:lang="de">Geändert: die fünf bereits vorhandenen Basis-Themes sind neue Versionen. Sie enthalten die neuen Soplos-Symbole, und im Dock des Xfce-Panels jedes Themes ist Soplos Terminal angeheftet.</li>
+          <li xml:lang="it">Modificato: i cinque temi di base già presenti sono versioni nuove. Includono le nuove icone di Soplos e il dock del pannello Xfce di ciascuno ha Soplos Terminal fissato.</li>
+          <li xml:lang="ru">Изменено: пять уже имевшихся базовых тем — новые версии. В них новые значки Soplos, а в доке панели Xfce каждой темы закреплён Soplos Terminal.</li>
+          <li xml:lang="ro">Modificat: cele cinci teme de bază existente sunt versiuni noi. Au pictogramele noi Soplos, iar în dock-ul panoului Xfce al fiecăreia este fixat Soplos Terminal.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>

@@ -98513,6 +98513,7 @@ usr/share/soplos-theme-manager/base-themes/2027-classic-black.sth	    x11/soplos
 usr/share/soplos-theme-manager/base-themes/2027-classic-white.sth	    x11/soplos-theme-manager
 usr/share/soplos-theme-manager/base-themes/2027-modern-black.sth	    x11/soplos-theme-manager
 usr/share/soplos-theme-manager/base-themes/2027-modern-white.sth	    x11/soplos-theme-manager
+usr/share/soplos-theme-manager/base-themes/2027-neo.sth	    x11/soplos-theme-manager
 usr/share/soplos-theme-manager/base-themes/2027-unity.sth	    x11/soplos-theme-manager
 usr/share/soplos-welcome-live/installer.json	    utils/soplos-welcome-live
 usr/share/terminfo/x/xterm-ghostty	    utils/ghostty,utils/ghostty-tip
