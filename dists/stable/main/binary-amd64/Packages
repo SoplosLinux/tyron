@@ -909,6 +909,28 @@ MD5sum: 25b917f1b9eb60e231659b2832e7a1d7
 Description: Theme manager for Soplos Linux Tyron
  Manage the themes, wallpapers, GTK themes, icons and cursors, panel, dock and login screen of Soplos Linux Tyron (Xfce).
 
+Package: soplos-users
+Version: 1.0.0
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, accountsservice, openssl
+Recommends: mate-polkit | policykit-1-gnome | lxpolkit | xfce-polkit
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-users/soplos-users_1.0.0_all.deb
+Size: 12568
+SHA256: a3775f6508c3d9d891072de135e5e958f0e740dc8e5f0ede576ebeb69972ad5c
+SHA1: de4291d3390df55e3a8d6bf914c2a435fbf3633c
+MD5sum: f90be01985c8e1c324cfa2472dd0f635
+Description: Basic manager of the user accounts for Soplos Linux
+ Soplos Users lists the users of the computer, adds and removes users, changes
+ their passwords and says who is an administrator. It is for the editions of
+ Soplos that have no manager of users of their own (Sway, Tyron).
+ .
+ It never runs as administrator: it asks AccountsService, the service GNOME
+ uses for the same job, and polkit asks for the password. A polkit agent must
+ be running in the session.
+
 Package: soplos-vmware-modules
 Version: 1.0.0
 Architecture: amd64

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.users</id>
+  <pkgname>soplos-users</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Users</name>
+
+  <summary>Basic manager of the user accounts: add, remove, passwords and administrators</summary>
+  <summary xml:lang="es">Gestor básico de cuentas de usuario: añadir, quitar, contraseñas y administradores</summary>
+  <summary xml:lang="fr">Gestionnaire simple des comptes utilisateurs : ajouter, retirer, mots de passe et administrateurs</summary>
+  <summary xml:lang="pt">Gestor básico de contas de utilizador: adicionar, remover, palavras-passe e administradores</summary>
+  <summary xml:lang="de">Einfache Verwaltung der Benutzerkonten: hinzufügen, entfernen, Passwörter und Administratoren</summary>
+  <summary xml:lang="it">Gestore semplice degli account utente: aggiungere, rimuovere, password e amministratori</summary>
+  <summary xml:lang="ro">Manager simplu al conturilor de utilizator: adăugare, eliminare, parole și administratori</summary>
+  <summary xml:lang="ru">Простой менеджер учётных записей: добавление, удаление, пароли и администраторы</summary>
+
+  <description>
+    <p>Soplos Users is a basic manager of the user accounts for the editions of Soplos that have none of their own. It lists the users, adds and removes them, changes their passwords and says who is an administrator.</p>
+    <p xml:lang="es">Soplos Users es un gestor básico de cuentas de usuario para las ediciones de Soplos que no tienen uno propio. Lista los usuarios, los añade y los quita, cambia sus contraseñas y dice quién es administrador.</p>
+    <p xml:lang="fr">Soplos Users est un gestionnaire simple de comptes utilisateurs pour les éditions de Soplos qui n'en ont pas. Il liste les utilisateurs, les ajoute et les retire, change leurs mots de passe et dit qui est administrateur.</p>
+    <p xml:lang="pt">O Soplos Users é um gestor básico de contas de utilizador para as edições do Soplos que não têm um próprio. Lista os utilizadores, adiciona-os e remove-os, muda as suas palavras-passe e diz quem é administrador.</p>
+    <p xml:lang="de">Soplos Users ist eine einfache Verwaltung der Benutzerkonten für die Editionen von Soplos, die keine eigene haben. Sie listet die Benutzer auf, fügt sie hinzu und entfernt sie, ändert ihre Passwörter und zeigt, wer Administrator ist.</p>
+    <p xml:lang="it">Soplos Users è un gestore semplice degli account utente per le edizioni di Soplos che non ne hanno uno proprio. Elenca gli utenti, li aggiunge e li rimuove, cambia le loro password e dice chi è amministratore.</p>
+    <p xml:lang="ro">Soplos Users este un manager simplu al conturilor de utilizator pentru edițiile Soplos care nu au unul propriu. Listează utilizatorii, îi adaugă și îi elimină, le schimbă parolele și spune cine este administrator.</p>
+    <p xml:lang="ru">Soplos Users — простой менеджер учётных записей для редакций Soplos, у которых нет своего. Он показывает пользователей, добавляет и удаляет их, меняет пароли и показывает, кто администратор.</p>
+  </description>
+
+  <icon type="stock">system-users</icon>
+  <launchable type="desktop-id">soplos-users.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <url type="bugtracker">https://github.com/SoplosLinux/soplos-users/issues</url>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Settings</category>
+    <category>DesktopSettings</category>
+  </categories>
+  <provides>
+    <binary>soplos-users</binary>
+  </provides>
+
+  <releases>
+    <release version="1.0.0" date="2026-12-23">
+      <description>
+        <p>First release: a basic manager of the user accounts.</p>
+        <p xml:lang="es">Primera versión: un gestor básico de cuentas de usuario.</p>
+        <p xml:lang="fr">Première version : un gestionnaire simple de comptes utilisateurs.</p>
+        <p xml:lang="pt">Primeira versão: um gestor básico de contas de utilizador.</p>
+        <p xml:lang="de">Erste Version: eine einfache Verwaltung der Benutzerkonten.</p>
+        <p xml:lang="it">Prima versione: un gestore semplice degli account utente.</p>
+        <p xml:lang="ro">Prima versiune: un manager simplu al conturilor de utilizator.</p>
+        <p xml:lang="ru">Первая версия: простой менеджер учётных записей.</p>
+        <ul>
+          <li>Lists the users of the computer with their picture and whether they are administrators</li>
+          <li xml:lang="es">Lista los usuarios del equipo con su imagen y si son administradores</li>
+          <li xml:lang="fr">Liste les utilisateurs de l'ordinateur avec leur image et s'ils sont administrateurs</li>
+          <li xml:lang="pt">Lista os utilizadores do computador com a sua imagem e se são administradores</li>
+          <li xml:lang="de">Listet die Benutzer des Computers mit ihrem Bild und ob sie Administratoren sind</li>
+          <li xml:lang="it">Elenca gli utenti del computer con la loro immagine e se sono amministratori</li>
+          <li xml:lang="ro">Listează utilizatorii calculatorului cu imaginea lor și dacă sunt administratori</li>
+          <li xml:lang="ru">Показывает пользователей компьютера с их изображением и признаком администратора</li>
+          <li>Adds a user with a full name, a user name suggested from it, a password and the choice of being an administrator</li>
+          <li xml:lang="es">Añade un usuario con nombre completo, un nombre de usuario sugerido a partir de él, una contraseña y la opción de ser administrador</li>
+          <li xml:lang="fr">Ajoute un utilisateur avec un nom complet, un nom d'utilisateur proposé à partir de celui-ci, un mot de passe et le choix d'être administrateur</li>
+          <li xml:lang="pt">Adiciona um utilizador com nome completo, um nome de utilizador sugerido a partir dele, uma palavra-passe e a opção de ser administrador</li>
+          <li xml:lang="de">Fügt einen Benutzer mit vollständigem Namen, einem daraus vorgeschlagenen Benutzernamen, einem Passwort und der Wahl, Administrator zu sein, hinzu</li>
+          <li xml:lang="it">Aggiunge un utente con nome completo, un nome utente suggerito da esso, una password e la scelta di essere amministratore</li>
+          <li xml:lang="ro">Adaugă un utilizator cu nume complet, un nume de utilizator sugerat din el, o parolă și alegerea de a fi administrator</li>
+          <li xml:lang="ru">Добавляет пользователя с полным именем, предложенным по нему именем пользователя, паролем и выбором роли администратора</li>
+          <li>Removes a user, keeping the files or deleting them with the user</li>
+          <li xml:lang="es">Quita un usuario, conservando los ficheros o borrándolos con el usuario</li>
+          <li xml:lang="fr">Retire un utilisateur, en gardant les fichiers ou en les supprimant avec lui</li>
+          <li xml:lang="pt">Remove um utilizador, mantendo os ficheiros ou apagando-os com o utilizador</li>
+          <li xml:lang="de">Entfernt einen Benutzer und behält die Dateien oder löscht sie mit dem Benutzer</li>
+          <li xml:lang="it">Rimuove un utente, conservando i file o eliminandoli con l'utente</li>
+          <li xml:lang="ro">Elimină un utilizator, păstrând fișierele sau ștergându-le odată cu utilizatorul</li>
+          <li xml:lang="ru">Удаляет пользователя, сохраняя файлы или удаляя их вместе с ним</li>
+          <li>Changes the password of a user and makes a user an administrator or a standard user</li>
+          <li xml:lang="es">Cambia la contraseña de un usuario y hace a un usuario administrador o usuario estándar</li>
+          <li xml:lang="fr">Change le mot de passe d'un utilisateur et rend un utilisateur administrateur ou utilisateur standard</li>
+          <li xml:lang="pt">Muda a palavra-passe de um utilizador e torna um utilizador administrador ou utilizador normal</li>
+          <li xml:lang="de">Ändert das Passwort eines Benutzers und macht einen Benutzer zum Administrator oder normalen Benutzer</li>
+          <li xml:lang="it">Cambia la password di un utente e rende un utente amministratore o utente standard</li>
+          <li xml:lang="ro">Schimbă parola unui utilizator și face dintr-un utilizator administrator sau utilizator obișnuit</li>
+          <li xml:lang="ru">Меняет пароль пользователя и делает пользователя администратором или обычным пользователем</li>
+          <li>Never runs as administrator: it asks AccountsService, the service GNOME uses, and polkit asks for the password</li>
+          <li xml:lang="es">Nunca se ejecuta como administrador: pide los cambios a AccountsService, el servicio que usa GNOME, y polkit pide la contraseña</li>
+          <li xml:lang="fr">Ne s'exécute jamais en administrateur : il demande les changements à AccountsService, le service que GNOME utilise, et polkit demande le mot de passe</li>
+          <li xml:lang="pt">Nunca é executado como administrador: pede as alterações ao AccountsService, o serviço que o GNOME usa, e o polkit pede a palavra-passe</li>
+          <li xml:lang="de">Läuft nie als Administrator: Es bittet AccountsService, den Dienst von GNOME, um die Änderungen, und polkit verlangt das Passwort</li>
+          <li xml:lang="it">Non gira mai come amministratore: chiede le modifiche ad AccountsService, il servizio che usa GNOME, e polkit chiede la password</li>
+          <li xml:lang="ro">Nu rulează niciodată ca administrator: cere modificările de la AccountsService, serviciul folosit de GNOME, iar polkit cere parola</li>
+          <li xml:lang="ru">Никогда не запускается от администратора: изменения просит у AccountsService, службы GNOME, а пароль запрашивает polkit</li>
+          <li>The interface in English, Spanish, German, French, Italian, Portuguese, Romanian and Russian, with the icons of the system theme</li>
+          <li xml:lang="es">La interfaz en inglés, español, alemán, francés, italiano, portugués, rumano y ruso, con los iconos del tema del sistema</li>
+          <li xml:lang="fr">L'interface en anglais, espagnol, allemand, français, italien, portugais, roumain et russe, avec les icônes du thème du système</li>
+          <li xml:lang="pt">A interface em inglês, espanhol, alemão, francês, italiano, português, romeno e russo, com os ícones do tema do sistema</li>
+          <li xml:lang="de">Die Oberfläche auf Englisch, Spanisch, Deutsch, Französisch, Italienisch, Portugiesisch, Rumänisch und Russisch, mit den Symbolen des Systemthemas</li>
+          <li xml:lang="it">L'interfaccia in inglese, spagnolo, tedesco, francese, italiano, portoghese, rumeno e russo, con le icone del tema di sistema</li>
+          <li xml:lang="ro">Interfața în engleză, spaniolă, germană, franceză, italiană, portugheză, română și rusă, cu pictogramele temei sistemului</li>
+          <li xml:lang="ru">Интерфейс на английском, испанском, немецком, французском, итальянском, португальском, румынском и русском, со значками системной темы</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

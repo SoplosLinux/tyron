@@ -166,6 +166,7 @@ usr/bin/soplos-system-service	    admin/soplos-system-service
 usr/bin/soplos-systemd-boot-editor	    admin/soplos-systemd-boot-editor
 usr/bin/soplos-terminal	    utils/soplos-terminal
 usr/bin/soplos-theme-manager	    x11/soplos-theme-manager
+usr/bin/soplos-users	    admin/soplos-users
 usr/bin/soplos-webapp-manager	    utils/soplos-webapp-manager
 usr/bin/soplos-welcome	    utils/soplos-welcome
 usr/bin/soplos-welcome-live	    utils/soplos-welcome-live
@@ -232,6 +233,7 @@ usr/share/applications/soplos-system-service.desktop	    admin/soplos-system-ser
 usr/share/applications/soplos-systemd-boot-editor.desktop	    admin/soplos-systemd-boot-editor
 usr/share/applications/soplos-terminal.desktop	    utils/soplos-terminal
 usr/share/applications/soplos-theme-manager.desktop	    x11/soplos-theme-manager
+usr/share/applications/soplos-users.desktop	    admin/soplos-users
 usr/share/applications/soplos-webapp-manager.desktop	    utils/soplos-webapp-manager
 usr/share/applications/soplos-welcome-live.desktop	    utils/soplos-welcome-live
 usr/share/applications/soplos-welcome.desktop	    utils/soplos-welcome
@@ -414,6 +416,7 @@ usr/share/doc/soplos-theme-manager/screenshots/screenshot06.png	    x11/soplos-t
 usr/share/doc/soplos-theme-manager/screenshots/screenshot07.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-theme-manager/screenshots/screenshot08.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-theme-manager/screenshots/screenshot09.png	    x11/soplos-theme-manager
+usr/share/doc/soplos-users/copyright	    admin/soplos-users
 usr/share/doc/soplos-vmware-modules/changelog.gz	    misc/soplos-vmware-modules
 usr/share/doc/soplos-webapp-manager/changelog.gz	    utils/soplos-webapp-manager
 usr/share/doc/soplos-webapp-manager/copyright	    utils/soplos-webapp-manager
@@ -98565,6 +98568,7 @@ usr/share/metainfo/org.soplos.systemdbooteditor.metainfo.xml	    admin/soplos-sy
 usr/share/metainfo/org.soplos.systemservice.metainfo.xml	    admin/soplos-system-service
 usr/share/metainfo/org.soplos.terminal.metainfo.xml	    utils/soplos-terminal
 usr/share/metainfo/org.soplos.thememanager.metainfo.xml	    x11/soplos-theme-manager
+usr/share/metainfo/org.soplos.users.metainfo.xml	    admin/soplos-users
 usr/share/metainfo/org.soplos.webappmanager.metainfo.xml	    utils/soplos-webapp-manager
 usr/share/metainfo/org.soplos.welcome.metainfo.xml	    utils/soplos-welcome
 usr/share/metainfo/org.soplos.welcomelive.metainfo.xml	    utils/soplos-welcome-live
