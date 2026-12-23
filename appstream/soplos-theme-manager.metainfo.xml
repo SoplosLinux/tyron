@@ -267,6 +267,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-8" date="2026-12-23">
+      <description>
+        <p>The 2027 base themes now use the Soplos themes.</p>
+        <p xml:lang="es">Los temas base 2027 usan ahora los temas de Soplos.</p>
+        <p xml:lang="fr">Les thèmes de base 2027 utilisent désormais les thèmes Soplos.</p>
+        <p xml:lang="pt">Os temas base 2027 usam agora os temas do Soplos.</p>
+        <p xml:lang="de">Die Basisthemes 2027 verwenden jetzt die Soplos-Themes.</p>
+        <p xml:lang="it">I temi di base 2027 ora usano i temi di Soplos.</p>
+        <p xml:lang="ru">Базовые темы 2027 теперь используют темы Soplos.</p>
+        <p xml:lang="ro">Temele de bază 2027 folosesc acum temele Soplos.</p>
+        <ul>
+          <li>Changed: windows and borders use Soplos-Dark in the black, Neo and Unity themes, and Soplos-Light in the white ones, instead of Orchis.</li>
+          <li xml:lang="es">Cambiado: las ventanas y los bordes usan Soplos-Dark en los temas negros, Neo y Unity, y Soplos-Light en los blancos, en lugar de Orchis.</li>
+          <li xml:lang="fr">Modifié : les fenêtres et les bordures utilisent Soplos-Dark dans les thèmes noirs, Neo et Unity, et Soplos-Light dans les blancs, au lieu d'Orchis.</li>
+          <li xml:lang="pt">Alterado: as janelas e as bordas usam Soplos-Dark nos temas pretos, Neo e Unity, e Soplos-Light nos brancos, em vez de Orchis.</li>
+          <li xml:lang="de">Geändert: Fenster und Rahmen verwenden Soplos-Dark in den schwarzen Themes, Neo und Unity und Soplos-Light in den weißen, statt Orchis.</li>
+          <li xml:lang="it">Modificato: le finestre e i bordi usano Soplos-Dark nei temi neri, Neo e Unity, e Soplos-Light in quelli bianchi, al posto di Orchis.</li>
+          <li xml:lang="ru">Изменено: окна и рамки используют Soplos-Dark в чёрных темах, Neo и Unity и Soplos-Light в белых вместо Orchis.</li>
+          <li xml:lang="ro">Modificat: ferestrele și marginile folosesc Soplos-Dark în temele negre, Neo și Unity și Soplos-Light în cele albe, în loc de Orchis.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-7" date="2026-12-23">
       <description>
         <p>Removing the islands of a panel now gives it back the background it had.</p>

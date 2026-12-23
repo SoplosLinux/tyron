@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyron/main/media"
-Time: 20261223T130723
+Time: 20261223T130921
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4089,6 +4089,18 @@ Screenshots:
       width: 1000
       height: 700
 Releases:
+  - version: "3.0.0-8"
+    type: stable
+    unix-timestamp: 1797984000
+    description:
+      C: "<p>The 2027 base themes now use the Soplos themes.</p><ul><li>Changed: windows and borders use Soplos-Dark in the black, Neo and Unity themes, and Soplos-Light in the white ones, instead of Orchis.</li></ul>"
+      de: "<p>Die Basisthemes 2027 verwenden jetzt die Soplos-Themes.</p><ul><li>Geändert: Fenster und Rahmen verwenden Soplos-Dark in den schwarzen Themes, Neo und Unity und Soplos-Light in den weißen, statt Orchis.</li></ul>"
+      es: "<p>Los temas base 2027 usan ahora los temas de Soplos.</p><ul><li>Cambiado: las ventanas y los bordes usan Soplos-Dark en los temas negros, Neo y Unity, y Soplos-Light en los blancos, en lugar de Orchis.</li></ul>"
+      fr: "<p>Les thèmes de base 2027 utilisent désormais les thèmes Soplos.</p><ul><li>Modifié : les fenêtres et les bordures utilisent Soplos-Dark dans les thèmes noirs, Neo et Unity, et Soplos-Light dans les blancs, au lieu d'Orchis.</li></ul>"
+      it: "<p>I temi di base 2027 ora usano i temi di Soplos.</p><ul><li>Modificato: le finestre e i bordi usano Soplos-Dark nei temi neri, Neo e Unity, e Soplos-Light in quelli bianchi, al posto di Orchis.</li></ul>"
+      pt: "<p>Os temas base 2027 usam agora os temas do Soplos.</p><ul><li>Alterado: as janelas e as bordas usam Soplos-Dark nos temas pretos, Neo e Unity, e Soplos-Light nos brancos, em vez de Orchis.</li></ul>"
+      ro: "<p>Temele de bază 2027 folosesc acum temele Soplos.</p><ul><li>Modificat: ferestrele și marginile folosesc Soplos-Dark în temele negre, Neo și Unity și Soplos-Light în cele albe, în loc de Orchis.</li></ul>"
+      ru: "<p>Базовые темы 2027 теперь используют темы Soplos.</p><ul><li>Изменено: окна и рамки используют Soplos-Dark в чёрных темах, Neo и Unity и Soplos-Light в белых вместо Orchis.</li></ul>"
   - version: "3.0.0-7"
     type: stable
     unix-timestamp: 1797984000
