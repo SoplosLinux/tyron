@@ -267,6 +267,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-6" date="2026-12-23">
+      <description>
+        <p>Panel islands now look separate from each other.</p>
+        <p xml:lang="es">Las islas del panel ahora se ven separadas entre sí.</p>
+        <p xml:lang="fr">Les îlots du tableau de bord apparaissent désormais bien séparés.</p>
+        <p xml:lang="pt">As ilhas do painel agora aparecem separadas umas das outras.</p>
+        <p xml:lang="de">Die Inseln der Leiste erscheinen jetzt voneinander getrennt.</p>
+        <p xml:lang="it">Le isole del pannello ora appaiono separate tra loro.</p>
+        <p xml:lang="ru">Острова на панели теперь выглядят отдельными.</p>
+        <p xml:lang="ro">Insulele din panou apar acum separate între ele.</p>
+        <ul>
+          <li>Fixed: the islands looked joined by a bar. The shadow that the window manager draws under panels is turned off while a panel has islands, and turned on again when there are none.</li>
+          <li xml:lang="es">Corregido: las islas parecían unidas por una barra. La sombra que el gestor de ventanas dibuja bajo los paneles se desactiva mientras un panel tiene islas y se vuelve a activar cuando no hay ninguna.</li>
+          <li xml:lang="fr">Corrigé : les îlots semblaient reliés par une barre. L'ombre que le gestionnaire de fenêtres dessine sous les panneaux est désactivée tant qu'un panneau a des îlots, puis réactivée quand il n'y en a plus.</li>
+          <li xml:lang="pt">Corrigido: as ilhas pareciam unidas por uma barra. A sombra que o gestor de janelas desenha sob os painéis é desativada enquanto um painel tem ilhas e volta a ser ativada quando não há nenhuma.</li>
+          <li xml:lang="de">Behoben: Die Inseln wirkten durch einen Balken verbunden. Der Schatten, den die Fensterverwaltung unter Panels zeichnet, ist ausgeschaltet, solange ein Panel Inseln hat, und wird wieder eingeschaltet, wenn es keine mehr gibt.</li>
+          <li xml:lang="it">Risolto: le isole sembravano unite da una barra. L'ombra che il gestore delle finestre disegna sotto i pannelli è disattivata finché un pannello ha delle isole e viene riattivata quando non ce ne sono.</li>
+          <li xml:lang="ru">Исправлено: острова казались соединёнными полосой. Тень, которую оконный менеджер рисует под панелями, отключается, пока на панели есть острова, и включается снова, когда их нет.</li>
+          <li xml:lang="ro">Corectat: insulele păreau unite printr-o bară. Umbra pe care gestionarul de ferestre o desenează sub panouri este dezactivată cât timp un panou are insule și reactivată când nu mai există niciuna.</li>
+          <li>Fixed: the islands at the two ends of a panel no longer touch the edge of the screen.</li>
+          <li xml:lang="es">Corregido: las islas de los dos extremos de un panel ya no tocan el borde de la pantalla.</li>
+          <li xml:lang="fr">Corrigé : les îlots aux deux extrémités d'un panneau ne touchent plus le bord de l'écran.</li>
+          <li xml:lang="pt">Corrigido: as ilhas nas duas extremidades de um painel já não tocam a borda do ecrã.</li>
+          <li xml:lang="de">Behoben: Die Inseln an den beiden Enden eines Panels berühren den Bildschirmrand nicht mehr.</li>
+          <li xml:lang="it">Risolto: le isole alle due estremità di un pannello non toccano più il bordo dello schermo.</li>
+          <li xml:lang="ru">Исправлено: острова на обоих концах панели больше не касаются края экрана.</li>
+          <li xml:lang="ro">Corectat: insulele de la cele două capete ale unui panou nu mai ating marginea ecranului.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-5" date="2026-12-23">
       <description>
         <p>Panel islands: each Xfce panel can be drawn as separate rounded blocks.</p>

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyron/main/media"
-Time: 20261223T021107
+Time: 20261223T022722
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4089,6 +4089,18 @@ Screenshots:
       width: 1000
       height: 700
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1797984000
+    description:
+      C: "<p>Panel islands now look separate from each other.</p><ul><li>Fixed: the islands looked joined by a bar. The shadow that the window manager draws under panels is turned off while a panel has islands, and turned on again when there are none.</li><li>Fixed: the islands at the two ends of a panel no longer touch the edge of the screen.</li></ul>"
+      de: "<p>Die Inseln der Leiste erscheinen jetzt voneinander getrennt.</p><ul><li>Behoben: Die Inseln wirkten durch einen Balken verbunden. Der Schatten, den die Fensterverwaltung unter Panels zeichnet, ist ausgeschaltet, solange ein Panel Inseln hat, und wird wieder eingeschaltet, wenn es keine mehr gibt.</li><li>Behoben: Die Inseln an den beiden Enden eines Panels berühren den Bildschirmrand nicht mehr.</li></ul>"
+      es: "<p>Las islas del panel ahora se ven separadas entre sí.</p><ul><li>Corregido: las islas parecían unidas por una barra. La sombra que el gestor de ventanas dibuja bajo los paneles se desactiva mientras un panel tiene islas y se vuelve a activar cuando no hay ninguna.</li><li>Corregido: las islas de los dos extremos de un panel ya no tocan el borde de la pantalla.</li></ul>"
+      fr: "<p>Les îlots du tableau de bord apparaissent désormais bien séparés.</p><ul><li>Corrigé : les îlots semblaient reliés par une barre. L'ombre que le gestionnaire de fenêtres dessine sous les panneaux est désactivée tant qu'un panneau a des îlots, puis réactivée quand il n'y en a plus.</li><li>Corrigé : les îlots aux deux extrémités d'un panneau ne touchent plus le bord de l'écran.</li></ul>"
+      it: "<p>Le isole del pannello ora appaiono separate tra loro.</p><ul><li>Risolto: le isole sembravano unite da una barra. L'ombra che il gestore delle finestre disegna sotto i pannelli è disattivata finché un pannello ha delle isole e viene riattivata quando non ce ne sono.</li><li>Risolto: le isole alle due estremità di un pannello non toccano più il bordo dello schermo.</li></ul>"
+      pt: "<p>As ilhas do painel agora aparecem separadas umas das outras.</p><ul><li>Corrigido: as ilhas pareciam unidas por uma barra. A sombra que o gestor de janelas desenha sob os painéis é desativada enquanto um painel tem ilhas e volta a ser ativada quando não há nenhuma.</li><li>Corrigido: as ilhas nas duas extremidades de um painel já não tocam a borda do ecrã.</li></ul>"
+      ro: "<p>Insulele din panou apar acum separate între ele.</p><ul><li>Corectat: insulele păreau unite printr-o bară. Umbra pe care gestionarul de ferestre o desenează sub panouri este dezactivată cât timp un panou are insule și reactivată când nu mai există niciuna.</li><li>Corectat: insulele de la cele două capete ale unui panou nu mai ating marginea ecranului.</li></ul>"
+      ru: "<p>Острова на панели теперь выглядят отдельными.</p><ul><li>Исправлено: острова казались соединёнными полосой. Тень, которую оконный менеджер рисует под панелями, отключается, пока на панели есть острова, и включается снова, когда их нет.</li><li>Исправлено: острова на обоих концах панели больше не касаются края экрана.</li></ul>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1797984000
