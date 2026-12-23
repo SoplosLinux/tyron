@@ -267,6 +267,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-23">
+      <description>
+        <p>Removing the islands of a panel now gives it back the background it had.</p>
+        <p xml:lang="es">Al quitar las islas, el panel recupera ahora el fondo que tenía.</p>
+        <p xml:lang="fr">Retirer les îlots d'un panneau lui rend désormais le fond qu'il avait.</p>
+        <p xml:lang="pt">Ao remover as ilhas, o painel recupera agora o fundo que tinha.</p>
+        <p xml:lang="de">Beim Entfernen der Inseln erhält das Panel jetzt wieder seinen vorherigen Hintergrund.</p>
+        <p xml:lang="it">Rimuovendo le isole, il pannello ora recupera lo sfondo che aveva.</p>
+        <p xml:lang="ru">При удалении островов панель теперь получает прежний фон.</p>
+        <p xml:lang="ro">La eliminarea insulelor, panoul își recapătă acum fundalul pe care îl avea.</p>
+        <ul>
+          <li>Fixed: a panel whose islands are removed gets back its own background, color and transparency included, instead of the one of the theme.</li>
+          <li xml:lang="es">Corregido: un panel al que se le quitan las islas recupera su propio fondo, con su color y su transparencia, en lugar del fondo del tema.</li>
+          <li xml:lang="fr">Corrigé : un panneau dont on retire les îlots retrouve son propre fond, couleur et transparence comprises, au lieu de celui du thème.</li>
+          <li xml:lang="pt">Corrigido: um painel ao qual se removem as ilhas recupera o seu próprio fundo, com a cor e a transparência, em vez do fundo do tema.</li>
+          <li xml:lang="de">Behoben: Ein Panel, dessen Inseln entfernt werden, erhält seinen eigenen Hintergrund samt Farbe und Transparenz zurück, statt des Hintergrunds des Themes.</li>
+          <li xml:lang="it">Risolto: un pannello a cui si tolgono le isole recupera il proprio sfondo, con colore e trasparenza, invece di quello del tema.</li>
+          <li xml:lang="ru">Исправлено: после удаления островов панель получает свой прежний фон, включая цвет и прозрачность, а не фон темы.</li>
+          <li xml:lang="ro">Corectat: un panou căruia i se elimină insulele își recapătă propriul fundal, cu tot cu culoare și transparență, în locul celui al temei.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-23">
       <description>
         <p>Panel islands now look separate from each other.</p>
