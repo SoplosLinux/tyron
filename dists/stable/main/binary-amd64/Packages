@@ -892,20 +892,20 @@ Description: Terminal emulator for Soplos Linux
  Terminal emulator for Soplos Linux with tabs and an overview of them, split panes and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications.
 
 Package: soplos-theme-manager
-Version: 3.0.0-4
+Version: 3.0.0-5
 Architecture: amd64
-Installed-Size: 57389
+Installed-Size: 57443
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: xfconf, pkexec, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: scrot, imagemagick, wmctrl, libnotify-bin
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-theme-manager/soplos-theme-manager_3.0.0-4_amd64.deb
-Size: 54064858
-SHA256: 64b6bda359a52fdac2855d12793e115a022eab862f8c929175492d77b0802145
-SHA1: cfd27e8eb0aa2cec41ab34a8f643e4c1bbb63bc4
-MD5sum: 25b917f1b9eb60e231659b2832e7a1d7
+Filename: pool/main/s/soplos-theme-manager/soplos-theme-manager_3.0.0-5_amd64.deb
+Size: 54093984
+SHA256: 773e4a321fd035c679ba123ee04cacc41d203d734004d9bb5dd3c60e9a51b811
+SHA1: f0e2d3f2a728144155882a2d26c6fc4e13228a9b
+MD5sum: 0f9f9f2839592960499983a44d942d79
 Description: Theme manager for Soplos Linux Tyron
  Manage the themes, wallpapers, GTK themes, icons and cursors, panel, dock and login screen of Soplos Linux Tyron (Xfce).
 

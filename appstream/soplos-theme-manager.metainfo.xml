@@ -267,6 +267,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-5" date="2026-12-23">
+      <description>
+        <p>Panel islands: each Xfce panel can be drawn as separate rounded blocks.</p>
+        <p xml:lang="es">Islas en el panel: cada panel de Xfce puede dibujarse como bloques redondeados separados.</p>
+        <p xml:lang="fr">Îlots dans le tableau de bord : chaque panneau Xfce peut être dessiné en blocs arrondis séparés.</p>
+        <p xml:lang="pt">Ilhas no painel: cada painel do Xfce pode ser desenhado como blocos arredondados separados.</p>
+        <p xml:lang="de">Inseln in der Leiste: Jedes Xfce-Panel kann als getrennte, abgerundete Blöcke dargestellt werden.</p>
+        <p xml:lang="it">Isole nel pannello: ogni pannello di Xfce può essere disegnato come blocchi arrotondati separati.</p>
+        <p xml:lang="ru">Острова на панели: каждую панель Xfce можно отображать отдельными скруглёнными блоками.</p>
+        <p xml:lang="ro">Insule în panou: fiecare panou Xfce poate fi desenat ca blocuri rotunjite separate.</p>
+        <ul>
+          <li>Added: an Islands card on the Panel page, with the corner radius, edge spacing, opacity and color of each panel. The islands are split at the separators of the panel.</li>
+          <li xml:lang="es">Añadido: una tarjeta Islas en la página Panel, con el radio de las esquinas, la separación del borde, la opacidad y el color de cada panel. Las islas se parten en los separadores del panel.</li>
+          <li xml:lang="fr">Ajouté : une carte Îlots dans la page Panneau, avec le rayon des coins, l'écart au bord, l'opacité et la couleur de chaque panneau. Les îlots sont divisés aux séparateurs du panneau.</li>
+          <li xml:lang="pt">Adicionado: um cartão Ilhas na página Painel, com o raio dos cantos, a distância à borda, a opacidade e a cor de cada painel. As ilhas dividem-se nos separadores do painel.</li>
+          <li xml:lang="de">Neu: eine Karte „Inseln“ auf der Seite Panel, mit Eckenradius, Randabstand, Deckkraft und Farbe jedes Panels. Die Inseln werden an den Trennern des Panels geteilt.</li>
+          <li xml:lang="it">Aggiunto: una scheda Isole nella pagina Pannello, con il raggio degli angoli, la distanza dal bordo, l'opacità e il colore di ogni pannello. Le isole sono divise ai separatori del pannello.</li>
+          <li xml:lang="ru">Добавлено: карточка «Острова» на странице «Панель» — радиус углов, отступ от края, непрозрачность и цвет каждой панели. Острова разделяются по разделителям панели.</li>
+          <li xml:lang="ro">Adăugat: un card Insule pe pagina Panou, cu raza colțurilor, distanța de margine, opacitatea și culoarea fiecărui panou. Insulele sunt împărțite la separatorii panoului.</li>
+          <li>Added: saved themes carry the islands, and applying a theme without them removes them.</li>
+          <li xml:lang="es">Añadido: los temas guardados incluyen las islas, y aplicar un tema sin ellas las quita.</li>
+          <li xml:lang="fr">Ajouté : les thèmes enregistrés conservent les îlots, et appliquer un thème sans îlots les supprime.</li>
+          <li xml:lang="pt">Adicionado: os temas guardados incluem as ilhas, e aplicar um tema sem elas remove-as.</li>
+          <li xml:lang="de">Neu: Gespeicherte Themes enthalten die Inseln, und das Anwenden eines Themes ohne Inseln entfernt sie.</li>
+          <li xml:lang="it">Aggiunto: i temi salvati includono le isole, e applicando un tema senza isole vengono rimosse.</li>
+          <li xml:lang="ru">Добавлено: сохранённые темы включают острова, а применение темы без островов убирает их.</li>
+          <li xml:lang="ro">Adăugat: temele salvate includ insulele, iar aplicarea unei teme fără insule le elimină.</li>
+          <li>Note: the workspace switcher stays outside the islands, and the compositor of the window manager is needed.</li>
+          <li xml:lang="es">Nota: el paginador queda fuera de las islas, y se necesita el compositor del gestor de ventanas.</li>
+          <li xml:lang="fr">Remarque : le sélecteur d'espaces de travail reste hors des îlots, et le compositeur du gestionnaire de fenêtres est nécessaire.</li>
+          <li xml:lang="pt">Nota: o alternador de áreas de trabalho fica fora das ilhas, e é necessário o compositor do gestor de janelas.</li>
+          <li xml:lang="de">Hinweis: Der Arbeitsflächenumschalter bleibt außerhalb der Inseln, und der Compositor der Fensterverwaltung wird benötigt.</li>
+          <li xml:lang="it">Nota: il selettore degli spazi di lavoro resta fuori dalle isole, ed è necessario il compositore del gestore delle finestre.</li>
+          <li xml:lang="ru">Примечание: переключатель рабочих мест остаётся вне островов; требуется композитор оконного менеджера.</li>
+          <li xml:lang="ro">Notă: comutatorul de spații de lucru rămâne în afara insulelor și este necesar compozitorul gestionarului de ferestre.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-4" date="2026-12-21">
       <description>
         <p>The base themes are renewed with the new icons and Soplos Terminal, and a sixth one is added: 2027-neo.</p>
