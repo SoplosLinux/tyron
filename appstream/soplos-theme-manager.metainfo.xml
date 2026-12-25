@@ -267,6 +267,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-9" date="2026-12-25">
+      <description>
+        <p>A dock set to hide itself hides again, with islands or without them.</p>
+        <p xml:lang="es">El dock configurado para ocultarse vuelve a ocultarse, con islas y sin ellas.</p>
+        <p xml:lang="fr">Un dock réglé pour se masquer se masque de nouveau, avec ou sans îlots.</p>
+        <p xml:lang="pt">Uma doca configurada para se ocultar volta a ocultar-se, com ou sem ilhas.</p>
+        <p xml:lang="de">Ein Dock, das sich ausblenden soll, blendet sich wieder aus, mit und ohne Inseln.</p>
+        <p xml:lang="it">Una dock impostata per nascondersi si nasconde di nuovo, con o senza isole.</p>
+        <p xml:lang="ru">Док, настроенный на скрытие, снова скрывается, с островами и без них.</p>
+        <p xml:lang="ro">Un dock setat să se ascundă se ascunde din nou, cu sau fără insule.</p>
+        <ul>
+          <li>Fixed: a dock or short panel that hides was saved floating, and Xfce never hides those. It is now snapped to its edge.</li>
+          <li xml:lang="es">Corregido: un dock o panel corto que se oculta se guardaba flotante, y Xfce nunca oculta esos. Ahora se ancla a su borde.</li>
+          <li xml:lang="fr">Corrigé : un dock ou un panneau court qui se masque était enregistré flottant, et Xfce ne masque jamais ceux-là. Il est désormais ancré à son bord.</li>
+          <li xml:lang="pt">Corrigido: uma doca ou painel curto que se oculta era guardado como flutuante, e o Xfce nunca oculta esses. Agora fica preso à sua margem.</li>
+          <li xml:lang="de">Behoben: Ein Dock oder kurzes Panel, das sich ausblendet, wurde schwebend gespeichert, und solche blendet Xfce nie aus. Es wird jetzt an seinem Rand verankert.</li>
+          <li xml:lang="it">Risolto: una dock o un pannello corto che si nasconde veniva salvato come fluttuante, e Xfce non nasconde mai quelli. Ora viene ancorato al suo bordo.</li>
+          <li xml:lang="ru">Исправлено: скрываемый док или короткая панель сохранялись плавающими, а такие Xfce никогда не скрывает. Теперь они прикрепляются к своему краю.</li>
+          <li xml:lang="ro">Corectat: un dock sau un panou scurt care se ascunde era salvat flotant, iar Xfce nu le ascunde niciodată pe acelea. Acum este fixat la marginea lui.</li>
+          <li>Fixed: themes with such a dock, as 2027-neo, are corrected when they are applied.</li>
+          <li xml:lang="es">Corregido: los temas con un dock así, como 2027-neo, se corrigen al aplicarlos.</li>
+          <li xml:lang="fr">Corrigé : les thèmes avec un tel dock, comme 2027-neo, sont corrigés lors de leur application.</li>
+          <li xml:lang="pt">Corrigido: os temas com uma doca assim, como 2027-neo, são corrigidos ao aplicá-los.</li>
+          <li xml:lang="de">Behoben: Themes mit einem solchen Dock, wie 2027-neo, werden beim Anwenden korrigiert.</li>
+          <li xml:lang="it">Risolto: i temi con una dock di questo tipo, come 2027-neo, vengono corretti quando si applicano.</li>
+          <li xml:lang="ru">Исправлено: темы с таким доком, например 2027-neo, исправляются при применении.</li>
+          <li xml:lang="ro">Corectat: temele cu un astfel de dock, precum 2027-neo, sunt corectate la aplicare.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-8" date="2026-12-23">
       <description>
         <p>The 2027 base themes now use the Soplos themes.</p>
