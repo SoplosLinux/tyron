@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyron/main/media"
-Time: 20261226T234703
+Time: 20261227T001642
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4149,6 +4149,18 @@ Screenshots:
       width: 1000
       height: 700
 Releases:
+  - version: "3.0.1"
+    type: stable
+    unix-timestamp: 1798329600
+    description:
+      C: "<p>The screenshot of a saved theme works in the Wayland session, and themes are applied faster.</p><ul><li>Fixed: the screenshot came out black in Wayland. Every window is hidden before it and comes back after it.</li><li>Fixed: the notice before the screenshot is shown in the language of the program.</li><li>Fixed: wallpapers and panel positions are right with scaled or turned monitors in Wayland.</li><li>Changed: the settings of Xfce are read and written much faster.</li></ul>"
+      de: "<p>Der Screenshot eines gespeicherten Themes funktioniert in der Wayland-Sitzung, und Themes werden schneller angewendet.</p><ul><li>Behoben: Der Screenshot war unter Wayland schwarz. Alle Fenster werden vorher ausgeblendet und kommen danach zurück.</li><li>Behoben: Der Hinweis vor dem Screenshot erscheint in der Sprache des Programms.</li><li>Behoben: Hintergrundbilder und Panelpositionen stimmen unter Wayland auch bei skalierten oder gedrehten Monitoren.</li><li>Geändert: Die Einstellungen von Xfce werden viel schneller gelesen und geschrieben.</li></ul>"
+      es: "<p>La captura de un tema guardado funciona en la sesión Wayland, y los temas se aplican más rápido.</p><ul><li>Corregido: la captura salía negra en Wayland. Todas las ventanas se ocultan antes y vuelven después.</li><li>Corregido: el aviso antes de la captura sale en el idioma del programa.</li><li>Corregido: los fondos y la posición de los paneles son correctos con monitores escalados o girados en Wayland.</li><li>Cambiado: los ajustes de Xfce se leen y se escriben mucho más rápido.</li></ul>"
+      fr: "<p>La capture d'un thème enregistré fonctionne dans la session Wayland, et les thèmes s'appliquent plus vite.</p><ul><li>Corrigé : la capture était noire sous Wayland. Toutes les fenêtres sont masquées avant et reviennent après.</li><li>Corrigé : l'avis avant la capture s'affiche dans la langue du programme.</li><li>Corrigé : les fonds d'écran et la position des panneaux sont corrects avec des écrans mis à l'échelle ou pivotés sous Wayland.</li><li>Modifié : les réglages de Xfce sont lus et écrits beaucoup plus vite.</li></ul>"
+      it: "<p>La schermata di un tema salvato funziona nella sessione Wayland e i temi si applicano più velocemente.</p><ul><li>Risolto: la schermata era nera in Wayland. Tutte le finestre vengono nascoste prima e tornano dopo.</li><li>Risolto: l'avviso prima della schermata appare nella lingua del programma.</li><li>Risolto: gli sfondi e la posizione dei pannelli sono corretti con monitor scalati o ruotati in Wayland.</li><li>Modificato: le impostazioni di Xfce vengono lette e scritte molto più velocemente.</li></ul>"
+      pt: "<p>A captura de um tema guardado funciona na sessão Wayland, e os temas são aplicados mais depressa.</p><ul><li>Corrigido: a captura saía preta em Wayland. Todas as janelas são ocultadas antes e voltam depois.</li><li>Corrigido: o aviso antes da captura aparece no idioma do programa.</li><li>Corrigido: os fundos e a posição dos painéis estão corretos com monitores escalados ou rodados em Wayland.</li><li>Alterado: as definições do Xfce são lidas e escritas muito mais depressa.</li></ul>"
+      ro: "<p>Captura de ecran a unei teme salvate funcționează în sesiunea Wayland, iar temele se aplică mai repede.</p><ul><li>Corectat: captura de ecran ieșea neagră în Wayland. Toate ferestrele sunt ascunse înainte și revin după.</li><li>Corectat: avizul dinaintea capturii apare în limba programului.</li><li>Corectat: fundalurile și poziția panourilor sunt corecte cu monitoare scalate sau rotite în Wayland.</li><li>Modificat: setările Xfce sunt citite și scrise mult mai repede.</li></ul>"
+      ru: "<p>Снимок экрана для сохранённой темы работает в сеансе Wayland, а темы применяются быстрее.</p><ul><li>Исправлено: в Wayland снимок экрана получался чёрным. Все окна скрываются перед ним и возвращаются после.</li><li>Исправлено: уведомление перед снимком экрана показывается на языке программы.</li><li>Исправлено: обои и положение панелей верны в Wayland при масштабированных или повёрнутых мониторах.</li><li>Изменено: настройки Xfce читаются и записываются намного быстрее.</li></ul>"
   - version: "3.0.0-9"
     type: stable
     unix-timestamp: 1798156800
