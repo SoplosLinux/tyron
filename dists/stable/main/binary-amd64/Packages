@@ -766,26 +766,26 @@ Description: Soplos Plymouth theme.
  Build date: 2025-12-20
 
 Package: soplos-release
-Version: 1.0.1-5
+Version: 1.0.1-7
 Architecture: all
 Maintainer: Sergi Perich
 Priority: required
 Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-5_all.deb
-Size: 2418768
-SHA256: 1f0e3d00215a13437cf1b6e67faebcd8cf557e77be051db1b8468adedf8e4e8e
-SHA1: 770dd87584201a7fcc31e4221c6badebad9da935
-MD5sum: 0e25b0fce4de6e4a26f3822f215973b4
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-7_all.deb
+Size: 2418028
+SHA256: 24d77c4b6f09ac97f8508ddb3a2edf899b418c9ae18dbae2e8787f9a033c7ab8
+SHA1: a3741763aa8526359d30f76bb617fb5c629bd0fe
+MD5sum: db64e77f1e0ffce22abaa5e0d1205845
 Description: Soplos Linux release information (internal system package)
  This package contains release information and version files for Soplos Linux.
  It is essential for operating system identification.
  .
  This is an internal system package and does not provide any user interface.
- This release corresponds to Soplos Linux Tyron 2026.12.
+ This release corresponds to Soplos Linux Tyron 2027.01.
 Essential: yes
 Replaces: base-files
 Depends: fonts-noto-color-emoji
-Recommends: branding-soplos (>= 0.0.1), soplos-grub-theme (>= 0.0.1), soplos-plymouth-theme (>= 0.0.1), soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
+Recommends: branding-soplos (>= 0.0.1), grub-theme-soplos-v2, plymouth-theme-soplos-v2, soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
 
 Package: soplos-repo-selector
 Version: 3.0.0-2
