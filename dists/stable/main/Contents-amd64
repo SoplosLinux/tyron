@@ -99388,4 +99388,5 @@ usr/share/vim/vimfiles/ftdetect/ghostty.vim	    utils/ghostty,utils/ghostty-tip
 usr/share/vim/vimfiles/ftplugin/ghostty.vim	    utils/ghostty,utils/ghostty-tip
 usr/share/vim/vimfiles/syntax/ghostty.vim	    utils/ghostty,utils/ghostty-tip
 usr/share/xfce4/vendorinfo-soplos	    admin/soplos-release
+usr/share/xfce4/helpers/soplos-terminal.desktop	    utils/soplos-terminal
 usr/share/zsh/site-functions/_ghostty	    utils/ghostty,utils/ghostty-tip
