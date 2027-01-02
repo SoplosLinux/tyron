@@ -268,19 +268,19 @@ Description: Native podcast editor with multitrack audio and chapters
  system.
 
 Package: limine
-Version: 12.11.1-0soplos1
+Version: 12.13.0-0soplos1
 Architecture: amd64
 Maintainer: Sergi Perich <info@soploslinux.com>
-Installed-Size: 1308
+Installed-Size: 1368
 Depends: libc6 (>= 2.34)
 Homepage: https://github.com/Limine-Bootloader/Limine
 Priority: optional
 Section: admin
-Filename: pool/main/l/limine/limine_12.11.1-0soplos1_amd64.deb
-Size: 543240
-SHA256: 51d9088a0eedd6c658e324273fa483001a44125bad282a49f911422ff989e968
-SHA1: 1bef5838690616644aab99d79f6ae4e097d13cb3
-MD5sum: ab5f4f22b70e51cea8863851a42a373c
+Filename: pool/main/l/limine/limine_12.13.0-0soplos1_amd64.deb
+Size: 568824
+SHA256: 195c91bec2ba1d7736d74a99b9b2c7f8fe99cd4f2ee61f17d1aa4b1cf403149e
+SHA1: 71613249513c924a7ad0b472bac3e6004e783ea8
+MD5sum: fc2d63c9f2db9925782fc62b056d3deb
 Description: modern, advanced, portable, multiprotocol bootloader
  Limine is a modern, advanced, portable, multiprotocol bootloader and boot
  manager. It boots Linux and other kernels on UEFI and legacy BIOS systems
