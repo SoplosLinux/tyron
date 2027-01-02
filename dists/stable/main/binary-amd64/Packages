@@ -911,18 +911,18 @@ Description: Theme manager for Soplos Linux Tyron
  Manage the themes, wallpapers, GTK themes, icons and cursors, panel, dock and login screen of Soplos Linux Tyron (Xfce).
 
 Package: soplos-themes
-Version: 0.1.1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: librsvg2-common, libglib2.0-bin, procps
 Homepage: https://soplos.org
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-themes/soplos-themes_0.1.1_all.deb
-Size: 37436
-SHA256: 1fe7a8c5bb27da3b087ad8408a2680f96fdbfff35913c1db65d962cd5ffd2081
-SHA1: 96d9b1a7c36cb76c8fb5166980aa951ff591eba6
-MD5sum: be87018ac4cd253c89a1f9459717bab1
+Filename: pool/main/s/soplos-themes/soplos-themes_0.1.1-1_all.deb
+Size: 37400
+SHA256: 1f294ee6ff5397afb2b5180ad2c484044e48dde13a50bf5b2e5a9e2867afb1fe
+SHA1: 1fd333485e5a8af9312cc024bb1357b9a87afbb8
+MD5sum: 7502d503ffac3170571d7e1e80b43619
 Description: Soplos desktop themes
  Dark and light themes matching the Soplos 3.0 applications.
 
