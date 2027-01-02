@@ -1129,18 +1129,18 @@ Description: Tela Soplos icon themes (default, dark and light) for Soplos Linux.
  Build date: 2026-12-18
 
 Package: telegram-desktop
-Version: 7.4.7-1
+Version: 7.6.0-1
 Architecture: amd64
 Maintainer: Sergi Perich <info@soploslinux.com>
-Installed-Size: 278328
+Installed-Size: 291116
 Depends: libc6, libatomic1, libblkid1, libbrotli1, libbz2-1.0, libcairo2, libdatrie1, libexpat1, libffi8, libfontconfig1, libfreetype6, libfribidi0, libglib2.0-0t64, libgraphite2-3, libharfbuzz0b, libmount1, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpixman-1-0, libpng16-16t64, libselinux1, libsystemd0, libthai0, libx11-6, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxdmcp6, libxext6, libxrender1, zlib1g
 Priority: optional
 Section: net
-Filename: pool/main/t/telegram-desktop/telegram-desktop_7.4.7-1_amd64.deb
-Size: 94055572
-SHA256: 19f65f5941357efd04123f8172b84774f2957a179f98e8b49a2ecb28fd80e41d
-SHA1: 64f54610ff50d1123fa3c5c27fa8bf8e795137e3
-MD5sum: 0742fac6f7278119ba71649c0c01c588
+Filename: pool/main/t/telegram-desktop/telegram-desktop_7.6.0-1_amd64.deb
+Size: 98030516
+SHA256: 51ba0df5509ac372969c08168179b348a4f8c96f5f9f0916f597f4cadd83c637
+SHA1: f86c538144e01943df4f4821535b2c125013ae02
+MD5sum: 782ae2804b1e1a4f2f950fe67e7c90e5
 Description: Telegram Desktop
  Official Telegram Desktop client for Linux.
 
